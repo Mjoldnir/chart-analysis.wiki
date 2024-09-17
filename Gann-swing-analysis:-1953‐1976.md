@@ -8,4 +8,4 @@ python 18.6-year-cycles/gann-swing-1953-1976.py
 
 Observations:
 
-* The mid cycle slow down is marked with a lower low on the monthly time-frame!
+* The mid cycle low down is marked with a lower low on the monthly time-frame!

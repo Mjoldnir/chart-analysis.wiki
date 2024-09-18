@@ -1,3 +1,8 @@
+Overview of cycle from https://x.com/bryankav123/status/1835567335626670194
+
+![Screenshot 2024-09-18 at 5 32 00 PM](https://github.com/user-attachments/assets/3340b5e9-cabf-489c-ab89-09a379ad4655)
+
+
 # Gann swing analysis: 1953-1976
 
 ```

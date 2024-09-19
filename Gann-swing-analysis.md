@@ -14,3 +14,12 @@ python 18.6-year-cycles/gann-swing-1953-1976.py
 Observations:
 
 * The mid cycle low down is marked with a lower low on the monthly time-frame!
+
+# Gann swing analysis: 2009-2027
+
+It was a lot harder to make swing chart catching the right highs and lows!
+
+Plot is not done. Move mid cycle swing high back to January!
+
+![Screenshot 2024-09-18 at 6 12 27 PM](https://github.com/user-attachments/assets/0c1a6bea-b45d-4b72-84d3-951258dd6353)
+

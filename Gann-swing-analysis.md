@@ -2,6 +2,16 @@ Overview of cycle from https://x.com/bryankav123/status/1835567335626670194
 
 ![image](https://github.com/user-attachments/assets/48c00b3e-b7e6-4780-9db5-715131918cfc)
 
+# Gann swing analysis: 1987-2007
+
+![Screenshot 2025-03-08 at 11 11 27 AM](https://github.com/user-attachments/assets/3fb42cf0-266d-4500-bc35-f98d8899203f)
+
+Observations:
+
+* had 3-4 lower low after mid cycle high (maybe because 1st 7 years of cycle were exponential?)
+* study the percent pullbacks of mid cycle corrections (this one looks like 50%)
+* the high of the cycle occurred more than 7 years after mid-cycle peak (could we see that in 2025-26?)
+* the high of the cycle was not much higher than the mid cycle high (probably because of exponential 1st cycle high)
 
 # Gann swing analysis: 1953-1976
 

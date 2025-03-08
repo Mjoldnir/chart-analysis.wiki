@@ -40,5 +40,6 @@ It was a lot harder to make swing chart catching the right highs and lows!
 
 Plot is not done. Move mid cycle swing high back to January!
 
-![Screenshot 2024-10-16 at 8 37 58 PM](https://github.com/user-attachments/assets/3c26fd1e-c174-4411-8ea9-785c9660eed9)
+![Screenshot 2025-03-08 at 11 20 23 AM](https://github.com/user-attachments/assets/9963a448-9324-4b21-96ae-edf561f38229)
+
 

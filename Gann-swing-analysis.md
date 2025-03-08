@@ -42,4 +42,7 @@ Plot is not done. Move mid cycle swing high back to January!
 
 ![Screenshot 2025-03-08 at 11 20 23 AM](https://github.com/user-attachments/assets/9963a448-9324-4b21-96ae-edf561f38229)
 
+# TODO
 
+* Reduce cycle to swing waves and plot them all on the same plot (scaled by each cycle low and high)
+* how many percent is each cycle?

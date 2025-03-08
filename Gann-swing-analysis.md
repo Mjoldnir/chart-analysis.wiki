@@ -2,6 +2,14 @@ Overview of cycle from https://x.com/bryankav123/status/1835567335626670194
 
 ![image](https://github.com/user-attachments/assets/48c00b3e-b7e6-4780-9db5-715131918cfc)
 
+# General observations
+
+* mid cycle correction creates lower lows in minimum 2 waves
+* mid cycle correction is ~50% of first cycle increase
+* high of cycle is close to 7 years after mid cycle high
+
+
+
 # Gann swing analysis: 1987-2007
 
 ![Screenshot 2025-03-08 at 11 11 27 AM](https://github.com/user-attachments/assets/3fb42cf0-266d-4500-bc35-f98d8899203f)
